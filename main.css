@@ -1,0 +1,77 @@
+* {
+    box-sizing: border-box;
+}
+
+@font-face {
+    font-family: "Arial Rounded";
+    src: url("Arial\ Rounded\ MT\ Bold\ Regular.ttf") format("truetype");
+    font-weight: bold;
+    font-style: normal;
+}
+
+h1 {
+    color: black;
+    font-size: 30px;
+}
+
+body {
+    font-family: "Arial Rounded";
+    background-color: rgb(173, 255, 241);
+    text-align: center;
+}
+
+button {
+    border-radius: 20px;
+    padding: 14px;
+    background: rgb(85, 255, 218);
+    font-family: "Arial Rounded";
+    border-width: 0;
+    transform: scale(1.5);
+    transition: transform 0.3s ease;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+button:active {
+    transform: scale(1.2);
+}
+
+#tree {
+    position: relative;
+    width: fit-content;
+    margin: 20px auto;
+    margin-bottom: 30px;
+    transform: scale(1);
+    transition: 0.3s ease;
+}
+ 
+#treeImage {
+    display: block;
+    width: 400px;
+    max-width: 80vw;
+    height: auto;
+}
+
+#tree:hover {
+    transform: scale(1.05);
+}
+
+#tree.placing {
+    outline: 3px dashed gold;
+}
+
+.gift {
+    position: absolute;
+    width: 10%;
+    transform: translate(-50%, -50%);
+}
+ 
+.gift:hover {
+    transform: translate(-50%, -50%) scale(1.2);
+}
+ 
+#tree.placing .gift {
+    pointer-events: none;
+}
