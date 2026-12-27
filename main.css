@@ -15,12 +15,13 @@ h1 {
 }
 
 body {
-    font-family: "Arial Rounded";
+    font-family: "Bahnschrift";
     background-color: rgb(173, 255, 241);
     text-align: center;
 }
 
-button {
+#hangButton,
+#cancelButton {
     border-radius: 20px;
     padding: 14px;
     background: rgb(85, 255, 218);
@@ -30,11 +31,13 @@ button {
     transition: transform 0.3s ease;
 }
 
-button:hover {
+#hangButton:hover,
+#cancelButton:hover {
     transform: scale(1.575);
 }
 
-button:active {
+#hangButton:active,
+#cancelButton:active {
     transform: scale(1.8);
 }
 
@@ -74,4 +77,41 @@ button:active {
  
 #tree.placing .gift {
     pointer-events: none;
+}
+
+#picker {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+#picker input {
+    position: absolute;
+    opacity: 0;
+}
+
+#picker img {
+    width: 56px;
+    height: 56px;
+    padding: 4px;
+    object-fit: contain;
+    border: 3px solid transparent;
+    border-radius: 12px;
+    cursor: pointer;
+}
+
+#picker input:checked + img {
+    border-color: rgb(141, 255, 255);
+    background: rgb(198, 255, 255);
+}
+
+#writeBox {
+    border-radius: 10px;
+}
+
+.writebutton {
+    background: rgb(151, 255, 255);
+    border: 2px solid rgb(34, 255, 255);
+    border-radius: 10px;
+    padding: 5px;
 }
